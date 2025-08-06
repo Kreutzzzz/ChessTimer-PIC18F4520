@@ -1,0 +1,1891 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"4690 C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4690: extern volatile unsigned char ADCON1 __attribute__((address(0xFC1)));
+[v _ADCON1 `Vuc ~T0 @X0 0 e@4033 ]
+"3752
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3752: extern volatile unsigned char CMCON __attribute__((address(0xFB4)));
+[v _CMCON `Vuc ~T0 @X0 0 e@4020 ]
+"1477
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1477: extern volatile unsigned char TRISA __attribute__((address(0xF92)));
+[v _TRISA `Vuc ~T0 @X0 0 e@3986 ]
+"1699
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1699: extern volatile unsigned char TRISB __attribute__((address(0xF93)));
+[v _TRISB `Vuc ~T0 @X0 0 e@3987 ]
+"1921
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1921: extern volatile unsigned char TRISC __attribute__((address(0xF94)));
+[v _TRISC `Vuc ~T0 @X0 0 e@3988 ]
+"2143
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2143: extern volatile unsigned char TRISD __attribute__((address(0xF95)));
+[v _TRISD `Vuc ~T0 @X0 0 e@3989 ]
+"2365
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2365: extern volatile unsigned char TRISE __attribute__((address(0xF96)));
+[v _TRISE `Vuc ~T0 @X0 0 e@3990 ]
+"632
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 632: extern volatile unsigned char PORTD __attribute__((address(0xF83)));
+[v _PORTD `Vuc ~T0 @X0 0 e@3971 ]
+"5010
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5010: extern volatile unsigned char SSPCON1 __attribute__((address(0xFC6)));
+[v _SSPCON1 `Vuc ~T0 @X0 0 e@4038 ]
+"5301
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5301: extern volatile unsigned char SSPADD __attribute__((address(0xFC8)));
+[v _SSPADD `Vuc ~T0 @X0 0 e@4040 ]
+"5080
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5080: extern volatile unsigned char SSPSTAT __attribute__((address(0xFC7)));
+[v _SSPSTAT `Vuc ~T0 @X0 0 e@4039 ]
+"277
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 277:     struct {
+[s S17 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S17 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"287
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 287:     struct {
+[s S18 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S18 . INT0 INT1 INT2 CCP2 KBI0 KBI1 KBI2 KBI3 ]
+"297
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 297:     struct {
+[s S19 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S19 . AN12 AN10 AN8 AN9 AN11 PGM PGC PGD ]
+"307
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 307:     struct {
+[s S20 :1 `uc 1 ]
+[n S20 . FLT0 ]
+"310
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 310:     struct {
+[s S21 :3 `uc 1 :1 `uc 1 ]
+[n S21 . . CCP2_PA2 ]
+"276
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 276: typedef union {
+[u S16 `S17 1 `S18 1 `S19 1 `S20 1 `S21 1 ]
+[n S16 . . . . . . ]
+"315
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 315: extern volatile PORTBbits_t PORTBbits __attribute__((address(0xF81)));
+[v _PORTBbits `VS16 ~T0 @X0 0 e@3969 ]
+[v F2518 `(v ~T0 @X0 1 tf1`ul ]
+"203 C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\pic18.h
+[v __delay `JF2518 ~T0 @X0 0 e ]
+[p i __delay ]
+"58 C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 58:     struct {
+[s S7 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S7 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
+"68
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 68:     struct {
+[s S8 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S8 . AN0 AN1 AN2 AN3 T0CKI AN4 OSC2 OSC1 ]
+"78
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 78:     struct {
+[s S9 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S9 . . VREFN VREFP . SS CLKO CLKI ]
+"87
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 87:     struct {
+[s S10 :5 `uc 1 :1 `uc 1 ]
+[n S10 . . NOT_SS ]
+"91
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 91:     struct {
+[s S11 :2 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 ]
+[n S11 . . CVREF . nSS ]
+"97
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 97:     struct {
+[s S12 :5 `uc 1 :1 `uc 1 ]
+[n S12 . . LVDIN ]
+"101
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 101:     struct {
+[s S13 :5 `uc 1 :1 `uc 1 ]
+[n S13 . . HLVDIN ]
+"105
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 105:     struct {
+[s S14 :4 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S14 . . C1OUT C2OUT ]
+"110
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 110:     struct {
+[s S15 :1 `uc 1 :6 `uc 1 :1 `uc 1 ]
+[n S15 . ULPWUIN . RJPU ]
+"57
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 57: typedef union {
+[u S6 `S7 1 `S8 1 `S9 1 `S10 1 `S11 1 `S12 1 `S13 1 `S14 1 `S15 1 ]
+[n S6 . . . . . . . . . . ]
+"116
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 116: extern volatile PORTAbits_t PORTAbits __attribute__((address(0xF80)));
+[v _PORTAbits `VS6 ~T0 @X0 0 e@3968 ]
+[p mainexit ]
+"16 ./DS1307_Driver.h
+[; ;./DS1307_Driver.h: 16: void init_DS(char ADDR);
+[v _init_DS `(v ~T0 @X0 0 ef1`uc ]
+"10
+[; ;./DS1307_Driver.h: 10: void write_Hour(char hour, char minute, char second);
+[v _write_Hour `(v ~T0 @X0 0 ef3`uc`uc`uc ]
+"12
+[; ;./DS1307_Driver.h: 12: void read_Hour(int *hour);
+[v _read_Hour `(v ~T0 @X0 0 ef1`*i ]
+"271 C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 271: extern volatile unsigned char PORTB __attribute__((address(0xF81)));
+[v _PORTB `Vuc ~T0 @X0 0 e@3969 ]
+"780
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 780:     struct {
+[s S34 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S34 . RE0 RE1 RE2 RE3 ]
+"786
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 786:     struct {
+[s S35 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S35 . RD WR CS MCLR ]
+"792
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 792:     struct {
+[s S36 :1 `uc 1 ]
+[n S36 . NOT_RD ]
+"795
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 795:     struct {
+[s S37 :1 `uc 1 :1 `uc 1 ]
+[n S37 . . NOT_WR ]
+"799
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 799:     struct {
+[s S38 :2 `uc 1 :1 `uc 1 ]
+[n S38 . . NOT_CS ]
+"803
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 803:     struct {
+[s S39 :3 `uc 1 :1 `uc 1 ]
+[n S39 . . NOT_MCLR ]
+"807
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 807:     struct {
+[s S40 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S40 . nRD nWR nCS nMCLR ]
+"813
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 813:     struct {
+[s S41 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S41 . AN5 AN6 AN7 VPP ]
+"819
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 819:     struct {
+[s S42 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S42 . PD2 PC2 CCP10 CCP9E ]
+"825
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 825:     struct {
+[s S43 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S43 . RDE WRE PB2 PC3E ]
+"779
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 779: typedef union {
+[u S33 `S34 1 `S35 1 `S36 1 `S37 1 `S38 1 `S39 1 `S40 1 `S41 1 `S42 1 `S43 1 ]
+[n S33 . . . . . . . . . . . ]
+"832
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 832: extern volatile PORTEbits_t PORTEbits __attribute__((address(0xF84)));
+[v _PORTEbits `VS33 ~T0 @X0 0 e@3972 ]
+"54 C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 54: __asm("PORTA equ 0F80h");
+[; <" PORTA equ 0F80h ;# ">
+"273
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 273: __asm("PORTB equ 0F81h");
+[; <" PORTB equ 0F81h ;# ">
+"452
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 452: __asm("PORTC equ 0F82h");
+[; <" PORTC equ 0F82h ;# ">
+"634
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 634: __asm("PORTD equ 0F83h");
+[; <" PORTD equ 0F83h ;# ">
+"776
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 776: __asm("PORTE equ 0F84h");
+[; <" PORTE equ 0F84h ;# ">
+"979
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 979: __asm("LATA equ 0F89h");
+[; <" LATA equ 0F89h ;# ">
+"1091
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1091: __asm("LATB equ 0F8Ah");
+[; <" LATB equ 0F8Ah ;# ">
+"1203
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1203: __asm("LATC equ 0F8Bh");
+[; <" LATC equ 0F8Bh ;# ">
+"1315
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1315: __asm("LATD equ 0F8Ch");
+[; <" LATD equ 0F8Ch ;# ">
+"1427
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1427: __asm("LATE equ 0F8Dh");
+[; <" LATE equ 0F8Dh ;# ">
+"1479
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1479: __asm("TRISA equ 0F92h");
+[; <" TRISA equ 0F92h ;# ">
+"1484
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1484: __asm("DDRA equ 0F92h");
+[; <" DDRA equ 0F92h ;# ">
+"1701
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1701: __asm("TRISB equ 0F93h");
+[; <" TRISB equ 0F93h ;# ">
+"1706
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1706: __asm("DDRB equ 0F93h");
+[; <" DDRB equ 0F93h ;# ">
+"1923
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1923: __asm("TRISC equ 0F94h");
+[; <" TRISC equ 0F94h ;# ">
+"1928
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 1928: __asm("DDRC equ 0F94h");
+[; <" DDRC equ 0F94h ;# ">
+"2145
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2145: __asm("TRISD equ 0F95h");
+[; <" TRISD equ 0F95h ;# ">
+"2150
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2150: __asm("DDRD equ 0F95h");
+[; <" DDRD equ 0F95h ;# ">
+"2367
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2367: __asm("TRISE equ 0F96h");
+[; <" TRISE equ 0F96h ;# ">
+"2372
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2372: __asm("DDRE equ 0F96h");
+[; <" DDRE equ 0F96h ;# ">
+"2531
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2531: __asm("OSCTUNE equ 0F9Bh");
+[; <" OSCTUNE equ 0F9Bh ;# ">
+"2596
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2596: __asm("PIE1 equ 0F9Dh");
+[; <" PIE1 equ 0F9Dh ;# ">
+"2673
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2673: __asm("PIR1 equ 0F9Eh");
+[; <" PIR1 equ 0F9Eh ;# ">
+"2750
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2750: __asm("IPR1 equ 0F9Fh");
+[; <" IPR1 equ 0F9Fh ;# ">
+"2827
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2827: __asm("PIE2 equ 0FA0h");
+[; <" PIE2 equ 0FA0h ;# ">
+"2893
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2893: __asm("PIR2 equ 0FA1h");
+[; <" PIR2 equ 0FA1h ;# ">
+"2959
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 2959: __asm("IPR2 equ 0FA2h");
+[; <" IPR2 equ 0FA2h ;# ">
+"3025
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3025: __asm("EECON1 equ 0FA6h");
+[; <" EECON1 equ 0FA6h ;# ">
+"3091
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3091: __asm("EECON2 equ 0FA7h");
+[; <" EECON2 equ 0FA7h ;# ">
+"3098
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3098: __asm("EEDATA equ 0FA8h");
+[; <" EEDATA equ 0FA8h ;# ">
+"3105
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3105: __asm("EEADR equ 0FA9h");
+[; <" EEADR equ 0FA9h ;# ">
+"3112
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3112: __asm("RCSTA equ 0FABh");
+[; <" RCSTA equ 0FABh ;# ">
+"3117
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3117: __asm("RCSTA1 equ 0FABh");
+[; <" RCSTA1 equ 0FABh ;# ">
+"3322
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3322: __asm("TXSTA equ 0FACh");
+[; <" TXSTA equ 0FACh ;# ">
+"3327
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3327: __asm("TXSTA1 equ 0FACh");
+[; <" TXSTA1 equ 0FACh ;# ">
+"3578
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3578: __asm("TXREG equ 0FADh");
+[; <" TXREG equ 0FADh ;# ">
+"3583
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3583: __asm("TXREG1 equ 0FADh");
+[; <" TXREG1 equ 0FADh ;# ">
+"3590
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3590: __asm("RCREG equ 0FAEh");
+[; <" RCREG equ 0FAEh ;# ">
+"3595
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3595: __asm("RCREG1 equ 0FAEh");
+[; <" RCREG1 equ 0FAEh ;# ">
+"3602
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3602: __asm("SPBRG equ 0FAFh");
+[; <" SPBRG equ 0FAFh ;# ">
+"3607
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3607: __asm("SPBRG1 equ 0FAFh");
+[; <" SPBRG1 equ 0FAFh ;# ">
+"3614
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3614: __asm("SPBRGH equ 0FB0h");
+[; <" SPBRGH equ 0FB0h ;# ">
+"3621
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3621: __asm("T3CON equ 0FB1h");
+[; <" T3CON equ 0FB1h ;# ">
+"3733
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3733: __asm("TMR3 equ 0FB2h");
+[; <" TMR3 equ 0FB2h ;# ">
+"3740
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3740: __asm("TMR3L equ 0FB2h");
+[; <" TMR3L equ 0FB2h ;# ">
+"3747
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3747: __asm("TMR3H equ 0FB3h");
+[; <" TMR3H equ 0FB3h ;# ">
+"3754
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3754: __asm("CMCON equ 0FB4h");
+[; <" CMCON equ 0FB4h ;# ">
+"3844
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3844: __asm("CVRCON equ 0FB5h");
+[; <" CVRCON equ 0FB5h ;# ">
+"3923
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3923: __asm("ECCP1AS equ 0FB6h");
+[; <" ECCP1AS equ 0FB6h ;# ">
+"3928
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 3928: __asm("ECCPAS equ 0FB6h");
+[; <" ECCPAS equ 0FB6h ;# ">
+"4085
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4085: __asm("PWM1CON equ 0FB7h");
+[; <" PWM1CON equ 0FB7h ;# ">
+"4090
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4090: __asm("ECCP1DEL equ 0FB7h");
+[; <" ECCP1DEL equ 0FB7h ;# ">
+"4223
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4223: __asm("BAUDCON equ 0FB8h");
+[; <" BAUDCON equ 0FB8h ;# ">
+"4228
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4228: __asm("BAUDCTL equ 0FB8h");
+[; <" BAUDCTL equ 0FB8h ;# ">
+"4403
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4403: __asm("CCP2CON equ 0FBAh");
+[; <" CCP2CON equ 0FBAh ;# ">
+"4482
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4482: __asm("CCPR2 equ 0FBBh");
+[; <" CCPR2 equ 0FBBh ;# ">
+"4489
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4489: __asm("CCPR2L equ 0FBBh");
+[; <" CCPR2L equ 0FBBh ;# ">
+"4496
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4496: __asm("CCPR2H equ 0FBCh");
+[; <" CCPR2H equ 0FBCh ;# ">
+"4503
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4503: __asm("CCP1CON equ 0FBDh");
+[; <" CCP1CON equ 0FBDh ;# ">
+"4600
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4600: __asm("CCPR1 equ 0FBEh");
+[; <" CCPR1 equ 0FBEh ;# ">
+"4607
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4607: __asm("CCPR1L equ 0FBEh");
+[; <" CCPR1L equ 0FBEh ;# ">
+"4614
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4614: __asm("CCPR1H equ 0FBFh");
+[; <" CCPR1H equ 0FBFh ;# ">
+"4621
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4621: __asm("ADCON2 equ 0FC0h");
+[; <" ADCON2 equ 0FC0h ;# ">
+"4692
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4692: __asm("ADCON1 equ 0FC1h");
+[; <" ADCON1 equ 0FC1h ;# ">
+"4777
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4777: __asm("ADCON0 equ 0FC2h");
+[; <" ADCON0 equ 0FC2h ;# ">
+"4896
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4896: __asm("ADRES equ 0FC3h");
+[; <" ADRES equ 0FC3h ;# ">
+"4903
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4903: __asm("ADRESL equ 0FC3h");
+[; <" ADRESL equ 0FC3h ;# ">
+"4910
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4910: __asm("ADRESH equ 0FC4h");
+[; <" ADRESH equ 0FC4h ;# ">
+"4917
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 4917: __asm("SSPCON2 equ 0FC5h");
+[; <" SSPCON2 equ 0FC5h ;# ">
+"5012
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5012: __asm("SSPCON1 equ 0FC6h");
+[; <" SSPCON1 equ 0FC6h ;# ">
+"5082
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5082: __asm("SSPSTAT equ 0FC7h");
+[; <" SSPSTAT equ 0FC7h ;# ">
+"5303
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5303: __asm("SSPADD equ 0FC8h");
+[; <" SSPADD equ 0FC8h ;# ">
+"5310
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5310: __asm("SSPBUF equ 0FC9h");
+[; <" SSPBUF equ 0FC9h ;# ">
+"5317
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5317: __asm("T2CON equ 0FCAh");
+[; <" T2CON equ 0FCAh ;# ">
+"5415
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5415: __asm("PR2 equ 0FCBh");
+[; <" PR2 equ 0FCBh ;# ">
+"5420
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5420: __asm("MEMCON equ 0FCBh");
+[; <" MEMCON equ 0FCBh ;# ">
+"5525
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5525: __asm("TMR2 equ 0FCCh");
+[; <" TMR2 equ 0FCCh ;# ">
+"5532
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5532: __asm("T1CON equ 0FCDh");
+[; <" T1CON equ 0FCDh ;# ">
+"5635
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5635: __asm("TMR1 equ 0FCEh");
+[; <" TMR1 equ 0FCEh ;# ">
+"5642
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5642: __asm("TMR1L equ 0FCEh");
+[; <" TMR1L equ 0FCEh ;# ">
+"5649
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5649: __asm("TMR1H equ 0FCFh");
+[; <" TMR1H equ 0FCFh ;# ">
+"5656
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5656: __asm("RCON equ 0FD0h");
+[; <" RCON equ 0FD0h ;# ">
+"5789
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5789: __asm("WDTCON equ 0FD1h");
+[; <" WDTCON equ 0FD1h ;# ">
+"5817
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5817: __asm("HLVDCON equ 0FD2h");
+[; <" HLVDCON equ 0FD2h ;# ">
+"5822
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 5822: __asm("LVDCON equ 0FD2h");
+[; <" LVDCON equ 0FD2h ;# ">
+"6087
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6087: __asm("OSCCON equ 0FD3h");
+[; <" OSCCON equ 0FD3h ;# ">
+"6170
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6170: __asm("T0CON equ 0FD5h");
+[; <" T0CON equ 0FD5h ;# ">
+"6253
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6253: __asm("TMR0 equ 0FD6h");
+[; <" TMR0 equ 0FD6h ;# ">
+"6260
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6260: __asm("TMR0L equ 0FD6h");
+[; <" TMR0L equ 0FD6h ;# ">
+"6267
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6267: __asm("TMR0H equ 0FD7h");
+[; <" TMR0H equ 0FD7h ;# ">
+"6274
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6274: __asm("STATUS equ 0FD8h");
+[; <" STATUS equ 0FD8h ;# ">
+"6345
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6345: __asm("FSR2 equ 0FD9h");
+[; <" FSR2 equ 0FD9h ;# ">
+"6352
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6352: __asm("FSR2L equ 0FD9h");
+[; <" FSR2L equ 0FD9h ;# ">
+"6359
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6359: __asm("FSR2H equ 0FDAh");
+[; <" FSR2H equ 0FDAh ;# ">
+"6366
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6366: __asm("PLUSW2 equ 0FDBh");
+[; <" PLUSW2 equ 0FDBh ;# ">
+"6373
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6373: __asm("PREINC2 equ 0FDCh");
+[; <" PREINC2 equ 0FDCh ;# ">
+"6380
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6380: __asm("POSTDEC2 equ 0FDDh");
+[; <" POSTDEC2 equ 0FDDh ;# ">
+"6387
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6387: __asm("POSTINC2 equ 0FDEh");
+[; <" POSTINC2 equ 0FDEh ;# ">
+"6394
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6394: __asm("INDF2 equ 0FDFh");
+[; <" INDF2 equ 0FDFh ;# ">
+"6401
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6401: __asm("BSR equ 0FE0h");
+[; <" BSR equ 0FE0h ;# ">
+"6408
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6408: __asm("FSR1 equ 0FE1h");
+[; <" FSR1 equ 0FE1h ;# ">
+"6415
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6415: __asm("FSR1L equ 0FE1h");
+[; <" FSR1L equ 0FE1h ;# ">
+"6422
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6422: __asm("FSR1H equ 0FE2h");
+[; <" FSR1H equ 0FE2h ;# ">
+"6429
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6429: __asm("PLUSW1 equ 0FE3h");
+[; <" PLUSW1 equ 0FE3h ;# ">
+"6436
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6436: __asm("PREINC1 equ 0FE4h");
+[; <" PREINC1 equ 0FE4h ;# ">
+"6443
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6443: __asm("POSTDEC1 equ 0FE5h");
+[; <" POSTDEC1 equ 0FE5h ;# ">
+"6450
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6450: __asm("POSTINC1 equ 0FE6h");
+[; <" POSTINC1 equ 0FE6h ;# ">
+"6457
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6457: __asm("INDF1 equ 0FE7h");
+[; <" INDF1 equ 0FE7h ;# ">
+"6464
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6464: __asm("WREG equ 0FE8h");
+[; <" WREG equ 0FE8h ;# ">
+"6476
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6476: __asm("FSR0 equ 0FE9h");
+[; <" FSR0 equ 0FE9h ;# ">
+"6483
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6483: __asm("FSR0L equ 0FE9h");
+[; <" FSR0L equ 0FE9h ;# ">
+"6490
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6490: __asm("FSR0H equ 0FEAh");
+[; <" FSR0H equ 0FEAh ;# ">
+"6497
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6497: __asm("PLUSW0 equ 0FEBh");
+[; <" PLUSW0 equ 0FEBh ;# ">
+"6504
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6504: __asm("PREINC0 equ 0FECh");
+[; <" PREINC0 equ 0FECh ;# ">
+"6511
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6511: __asm("POSTDEC0 equ 0FEDh");
+[; <" POSTDEC0 equ 0FEDh ;# ">
+"6518
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6518: __asm("POSTINC0 equ 0FEEh");
+[; <" POSTINC0 equ 0FEEh ;# ">
+"6525
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6525: __asm("INDF0 equ 0FEFh");
+[; <" INDF0 equ 0FEFh ;# ">
+"6532
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6532: __asm("INTCON3 equ 0FF0h");
+[; <" INTCON3 equ 0FF0h ;# ">
+"6624
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6624: __asm("INTCON2 equ 0FF1h");
+[; <" INTCON2 equ 0FF1h ;# ">
+"6694
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6694: __asm("INTCON equ 0FF2h");
+[; <" INTCON equ 0FF2h ;# ">
+"6811
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6811: __asm("PROD equ 0FF3h");
+[; <" PROD equ 0FF3h ;# ">
+"6818
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6818: __asm("PRODL equ 0FF3h");
+[; <" PRODL equ 0FF3h ;# ">
+"6825
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6825: __asm("PRODH equ 0FF4h");
+[; <" PRODH equ 0FF4h ;# ">
+"6832
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6832: __asm("TABLAT equ 0FF5h");
+[; <" TABLAT equ 0FF5h ;# ">
+"6841
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6841: __asm("TBLPTR equ 0FF6h");
+[; <" TBLPTR equ 0FF6h ;# ">
+"6848
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6848: __asm("TBLPTRL equ 0FF6h");
+[; <" TBLPTRL equ 0FF6h ;# ">
+"6855
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6855: __asm("TBLPTRH equ 0FF7h");
+[; <" TBLPTRH equ 0FF7h ;# ">
+"6862
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6862: __asm("TBLPTRU equ 0FF8h");
+[; <" TBLPTRU equ 0FF8h ;# ">
+"6871
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6871: __asm("PCLAT equ 0FF9h");
+[; <" PCLAT equ 0FF9h ;# ">
+"6878
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6878: __asm("PC equ 0FF9h");
+[; <" PC equ 0FF9h ;# ">
+"6885
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6885: __asm("PCL equ 0FF9h");
+[; <" PCL equ 0FF9h ;# ">
+"6892
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6892: __asm("PCLATH equ 0FFAh");
+[; <" PCLATH equ 0FFAh ;# ">
+"6899
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6899: __asm("PCLATU equ 0FFBh");
+[; <" PCLATU equ 0FFBh ;# ">
+"6906
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6906: __asm("STKPTR equ 0FFCh");
+[; <" STKPTR equ 0FFCh ;# ">
+"6980
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6980: __asm("TOS equ 0FFDh");
+[; <" TOS equ 0FFDh ;# ">
+"6987
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6987: __asm("TOSL equ 0FFDh");
+[; <" TOSL equ 0FFDh ;# ">
+"6994
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 6994: __asm("TOSH equ 0FFEh");
+[; <" TOSH equ 0FFEh ;# ">
+"7001
+[; ;C:/Users/Matheus/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f4520.h: 7001: __asm("TOSU equ 0FFFh");
+[; <" TOSU equ 0FFFh ;# ">
+"5 ChessTimer.c
+[p x MCLRE  =  ON   WDT  =  OFF   OSC  =  INTIO67 ]
+"9
+[v _binary_pattern `uc ~T0 @X0 -> 11 `i e ]
+[i _binary_pattern
+:U ..
+-> -> 64 `i `uc
+-> -> 121 `i `uc
+-> -> 36 `i `uc
+-> -> 48 `i `uc
+-> -> 25 `i `uc
+-> -> 18 `i `uc
+-> -> 2 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 16 `i `uc
+-> -> 255 `i `uc
+..
+]
+"31
+[; ;ChessTimer.c: 31: void config(){
+[v _config `(v ~T0 @X0 1 ef ]
+{
+[e :U _config ]
+[f ]
+"32
+[; ;ChessTimer.c: 32:     ADCON1 = 0x0f;
+[e = _ADCON1 -> -> 15 `i `uc ]
+"33
+[; ;ChessTimer.c: 33:     CMCON = 0x07;
+[e = _CMCON -> -> 7 `i `uc ]
+"34
+[; ;ChessTimer.c: 34:     TRISA = 0xff;
+[e = _TRISA -> -> 255 `i `uc ]
+"35
+[; ;ChessTimer.c: 35:     TRISB = 0x00;
+[e = _TRISB -> -> 0 `i `uc ]
+"36
+[; ;ChessTimer.c: 36:     TRISC = 0xff;
+[e = _TRISC -> -> 255 `i `uc ]
+"37
+[; ;ChessTimer.c: 37:     TRISD = 0x00;
+[e = _TRISD -> -> 0 `i `uc ]
+"38
+[; ;ChessTimer.c: 38:     TRISE = 0x00;
+[e = _TRISE -> -> 0 `i `uc ]
+"39
+[; ;ChessTimer.c: 39:     PORTD = 0x00;
+[e = _PORTD -> -> 0 `i `uc ]
+"42
+[; ;ChessTimer.c: 42:  SSPCON1 = 0b00101000;
+[e = _SSPCON1 -> -> 40 `i `uc ]
+"43
+[; ;ChessTimer.c: 43:  SSPADD = 39;
+[e = _SSPADD -> -> 39 `i `uc ]
+"44
+[; ;ChessTimer.c: 44:  SSPSTAT = 0b10000000;
+[e = _SSPSTAT -> -> 128 `i `uc ]
+"45
+[; ;ChessTimer.c: 45: }
+[e :UE 281 ]
+}
+"47
+[; ;ChessTimer.c: 47: void display_data(int tempo[]){
+[v _display_data `(v ~T0 @X0 1 ef1`*i ]
+{
+[e :U _display_data ]
+[v _tempo `*i ~T0 @X0 1 r1 ]
+[f ]
+"48
+[; ;ChessTimer.c: 48:   PORTD = binary_pattern[tempo[0]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 0 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"49
+[; ;ChessTimer.c: 49:   PORTBbits.RB0 = 1;
+[e = . . _PORTBbits 0 0 -> -> 1 `i `uc ]
+"50
+[; ;ChessTimer.c: 50:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"51
+[; ;ChessTimer.c: 51:   PORTBbits.RB0 = 0;
+[e = . . _PORTBbits 0 0 -> -> 0 `i `uc ]
+"52
+[; ;ChessTimer.c: 52:   PORTD = binary_pattern[tempo[1]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"53
+[; ;ChessTimer.c: 53:   PORTBbits.RB1 = 1;
+[e = . . _PORTBbits 0 1 -> -> 1 `i `uc ]
+"54
+[; ;ChessTimer.c: 54:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"55
+[; ;ChessTimer.c: 55:   PORTBbits.RB1 = 0;
+[e = . . _PORTBbits 0 1 -> -> 0 `i `uc ]
+"56
+[; ;ChessTimer.c: 56:   PORTD = binary_pattern[tempo[2]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"57
+[; ;ChessTimer.c: 57:   PORTBbits.RB2 = 1;
+[e = . . _PORTBbits 0 2 -> -> 1 `i `uc ]
+"58
+[; ;ChessTimer.c: 58:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"59
+[; ;ChessTimer.c: 59:   PORTBbits.RB2 = 0;
+[e = . . _PORTBbits 0 2 -> -> 0 `i `uc ]
+"60
+[; ;ChessTimer.c: 60:   PORTD=binary_pattern[tempo[3]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"61
+[; ;ChessTimer.c: 61:   PORTBbits.RB3 = 1;
+[e = . . _PORTBbits 0 3 -> -> 1 `i `uc ]
+"62
+[; ;ChessTimer.c: 62:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"63
+[; ;ChessTimer.c: 63:   PORTBbits.RB3 = 0;
+[e = . . _PORTBbits 0 3 -> -> 0 `i `uc ]
+"64
+[; ;ChessTimer.c: 64:   PORTD=binary_pattern[tempo[4]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 4 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"65
+[; ;ChessTimer.c: 65:   PORTBbits.RB4 = 1;
+[e = . . _PORTBbits 0 4 -> -> 1 `i `uc ]
+"66
+[; ;ChessTimer.c: 66:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"67
+[; ;ChessTimer.c: 67:   PORTBbits.RB4 = 0;
+[e = . . _PORTBbits 0 4 -> -> 0 `i `uc ]
+"68
+[; ;ChessTimer.c: 68:     PORTD=binary_pattern[tempo[5]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"69
+[; ;ChessTimer.c: 69:   PORTBbits.RB5 = 1;
+[e = . . _PORTBbits 0 5 -> -> 1 `i `uc ]
+"70
+[; ;ChessTimer.c: 70:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"71
+[; ;ChessTimer.c: 71:   PORTBbits.RB5 = 0;
+[e = . . _PORTBbits 0 5 -> -> 0 `i `uc ]
+"72
+[; ;ChessTimer.c: 72:   PORTD=binary_pattern[tempo[6]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"73
+[; ;ChessTimer.c: 73:   PORTBbits.RB6 = 1;
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+"74
+[; ;ChessTimer.c: 74:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"75
+[; ;ChessTimer.c: 75:   PORTBbits.RB6 = 0;
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+"76
+[; ;ChessTimer.c: 76:   PORTD=binary_pattern[tempo[7]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"77
+[; ;ChessTimer.c: 77:   PORTBbits.RB7 = 1;
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+"78
+[; ;ChessTimer.c: 78:   _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"79
+[; ;ChessTimer.c: 79:   PORTBbits.RB7 = 0;
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+"80
+[; ;ChessTimer.c: 80:    }
+[e :UE 282 ]
+}
+"82
+[; ;ChessTimer.c: 82: void display_data_refresh(int tempo[], int digito){
+[v _display_data_refresh `(v ~T0 @X0 1 ef2`*i`i ]
+{
+[e :U _display_data_refresh ]
+[v _tempo `*i ~T0 @X0 1 r1 ]
+[v _digito `i ~T0 @X0 1 r2 ]
+[f ]
+"83
+[; ;ChessTimer.c: 83:   if(digito!=0){
+[e $ ! != _digito -> 0 `i 284  ]
+{
+"84
+[; ;ChessTimer.c: 84:     PORTD = binary_pattern[tempo[0]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 0 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"85
+[; ;ChessTimer.c: 85:     PORTBbits.RB0 = 1;
+[e = . . _PORTBbits 0 0 -> -> 1 `i `uc ]
+"86
+[; ;ChessTimer.c: 86:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"87
+[; ;ChessTimer.c: 87:     PORTBbits.RB0 = 0;
+[e = . . _PORTBbits 0 0 -> -> 0 `i `uc ]
+"88
+[; ;ChessTimer.c: 88:   }
+}
+[e :U 284 ]
+"90
+[; ;ChessTimer.c: 90:   if(digito!=1){
+[e $ ! != _digito -> 1 `i 285  ]
+{
+"91
+[; ;ChessTimer.c: 91:     PORTD = binary_pattern[tempo[1]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"92
+[; ;ChessTimer.c: 92:     PORTBbits.RB1 = 1;
+[e = . . _PORTBbits 0 1 -> -> 1 `i `uc ]
+"93
+[; ;ChessTimer.c: 93:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"94
+[; ;ChessTimer.c: 94:     PORTBbits.RB1 = 0;
+[e = . . _PORTBbits 0 1 -> -> 0 `i `uc ]
+"95
+[; ;ChessTimer.c: 95:   }
+}
+[e :U 285 ]
+"97
+[; ;ChessTimer.c: 97:   if(digito!=2){
+[e $ ! != _digito -> 2 `i 286  ]
+{
+"98
+[; ;ChessTimer.c: 98:     PORTD = binary_pattern[tempo[2]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"99
+[; ;ChessTimer.c: 99:     PORTBbits.RB2 = 1;
+[e = . . _PORTBbits 0 2 -> -> 1 `i `uc ]
+"100
+[; ;ChessTimer.c: 100:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"101
+[; ;ChessTimer.c: 101:     PORTBbits.RB2 = 0;
+[e = . . _PORTBbits 0 2 -> -> 0 `i `uc ]
+"102
+[; ;ChessTimer.c: 102:   }
+}
+[e :U 286 ]
+"104
+[; ;ChessTimer.c: 104:   if(digito!=3){
+[e $ ! != _digito -> 3 `i 287  ]
+{
+"105
+[; ;ChessTimer.c: 105:     PORTD=binary_pattern[tempo[3]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"106
+[; ;ChessTimer.c: 106:     PORTBbits.RB3 = 1;
+[e = . . _PORTBbits 0 3 -> -> 1 `i `uc ]
+"107
+[; ;ChessTimer.c: 107:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"108
+[; ;ChessTimer.c: 108:     PORTBbits.RB3 = 0;
+[e = . . _PORTBbits 0 3 -> -> 0 `i `uc ]
+"109
+[; ;ChessTimer.c: 109:   }
+}
+[e :U 287 ]
+"111
+[; ;ChessTimer.c: 111:   if(digito!=4){
+[e $ ! != _digito -> 4 `i 288  ]
+{
+"112
+[; ;ChessTimer.c: 112:     PORTD=binary_pattern[tempo[4]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 4 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"113
+[; ;ChessTimer.c: 113:     PORTBbits.RB4 = 1;
+[e = . . _PORTBbits 0 4 -> -> 1 `i `uc ]
+"114
+[; ;ChessTimer.c: 114:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"115
+[; ;ChessTimer.c: 115:     PORTBbits.RB4 = 0;
+[e = . . _PORTBbits 0 4 -> -> 0 `i `uc ]
+"116
+[; ;ChessTimer.c: 116:   }
+}
+[e :U 288 ]
+"118
+[; ;ChessTimer.c: 118:   if(digito!=5){
+[e $ ! != _digito -> 5 `i 289  ]
+{
+"119
+[; ;ChessTimer.c: 119:     PORTD=binary_pattern[tempo[5]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"120
+[; ;ChessTimer.c: 120:     PORTBbits.RB5 = 1;
+[e = . . _PORTBbits 0 5 -> -> 1 `i `uc ]
+"121
+[; ;ChessTimer.c: 121:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"122
+[; ;ChessTimer.c: 122:     PORTBbits.RB5 = 0;
+[e = . . _PORTBbits 0 5 -> -> 0 `i `uc ]
+"123
+[; ;ChessTimer.c: 123:   }
+}
+[e :U 289 ]
+"125
+[; ;ChessTimer.c: 125:   if(digito!=6){
+[e $ ! != _digito -> 6 `i 290  ]
+{
+"126
+[; ;ChessTimer.c: 126:     PORTD=binary_pattern[tempo[6]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"127
+[; ;ChessTimer.c: 127:     PORTBbits.RB6 = 1;
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+"128
+[; ;ChessTimer.c: 128:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"129
+[; ;ChessTimer.c: 129:     PORTBbits.RB6 = 0;
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+"130
+[; ;ChessTimer.c: 130:   }
+}
+[e :U 290 ]
+"132
+[; ;ChessTimer.c: 132:   if(digito!=7){
+[e $ ! != _digito -> 7 `i 291  ]
+{
+"133
+[; ;ChessTimer.c: 133:     PORTD=binary_pattern[tempo[7]];
+[e = _PORTD *U + &U _binary_pattern * -> -> *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x `ui `ux -> -> # *U &U _binary_pattern `ui `ux ]
+"134
+[; ;ChessTimer.c: 134:     PORTBbits.RB7 = 1;
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+"135
+[; ;ChessTimer.c: 135:     _delay((unsigned long)((1)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"136
+[; ;ChessTimer.c: 136:     PORTBbits.RB7 = 0;
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+"137
+[; ;ChessTimer.c: 137:   }
+}
+[e :U 291 ]
+"138
+[; ;ChessTimer.c: 138: }
+[e :UE 283 ]
+}
+"140
+[; ;ChessTimer.c: 140: void menu(int tempo[], int tempoinc[]){
+[v _menu `(v ~T0 @X0 1 ef2`*i`*i ]
+{
+[e :U _menu ]
+[v _tempo `*i ~T0 @X0 1 r1 ]
+[v _tempoinc `*i ~T0 @X0 1 r2 ]
+[f ]
+"141
+[; ;ChessTimer.c: 141:     int datual=0;
+[v _datual `i ~T0 @X0 1 a ]
+[e = _datual -> 0 `i ]
+"143
+[; ;ChessTimer.c: 143:     while(PORTAbits.RA6==1 && PORTAbits.RA7==1){
+[e $U 293  ]
+[e :U 294 ]
+{
+"144
+[; ;ChessTimer.c: 144:         if(PORTAbits.RA2==0){
+[e $ ! == -> . . _PORTAbits 0 2 `i -> 0 `i 296  ]
+{
+"145
+[; ;ChessTimer.c: 145:             if(tempo[datual]<9)
+[e $ ! < *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 9 `i 297  ]
+"146
+[; ;ChessTimer.c: 146:               tempo[datual]+=1;
+[e =+ *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 1 `i ]
+[e :U 297 ]
+"147
+[; ;ChessTimer.c: 147:             if(tempo[datual]==6 && (datual==2 || datual==6))
+[e $ ! && == *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 6 `i || == _datual -> 2 `i == _datual -> 6 `i 298  ]
+"148
+[; ;ChessTimer.c: 148:               tempo[datual]-=1;
+[e =- *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 1 `i ]
+[e :U 298 ]
+"149
+[; ;ChessTimer.c: 149:             while(PORTAbits.RA2==0)
+[e $U 299  ]
+[e :U 300 ]
+"150
+[; ;ChessTimer.c: 150:               display_data(tempo);
+[e ( _display_data (1 _tempo ]
+[e :U 299 ]
+"149
+[; ;ChessTimer.c: 149:             while(PORTAbits.RA2==0)
+[e $ == -> . . _PORTAbits 0 2 `i -> 0 `i 300  ]
+[e :U 301 ]
+"151
+[; ;ChessTimer.c: 151:         }
+}
+[e :U 296 ]
+"152
+[; ;ChessTimer.c: 152:         if(PORTAbits.RA3==0){
+[e $ ! == -> . . _PORTAbits 0 3 `i -> 0 `i 302  ]
+{
+"153
+[; ;ChessTimer.c: 153:             if(tempo[datual]>0)
+[e $ ! > *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 0 `i 303  ]
+"154
+[; ;ChessTimer.c: 154:               tempo[datual]-=1;
+[e =- *U + _tempo * -> _datual `x -> -> # *U _tempo `i `x -> 1 `i ]
+[e :U 303 ]
+"155
+[; ;ChessTimer.c: 155:             while(PORTAbits.RA3==0)
+[e $U 304  ]
+[e :U 305 ]
+"156
+[; ;ChessTimer.c: 156:               display_data(tempo);
+[e ( _display_data (1 _tempo ]
+[e :U 304 ]
+"155
+[; ;ChessTimer.c: 155:             while(PORTAbits.RA3==0)
+[e $ == -> . . _PORTAbits 0 3 `i -> 0 `i 305  ]
+[e :U 306 ]
+"157
+[; ;ChessTimer.c: 157:         }
+}
+[e :U 302 ]
+"158
+[; ;ChessTimer.c: 158:          if(PORTAbits.RA5==0){
+[e $ ! == -> . . _PORTAbits 0 5 `i -> 0 `i 307  ]
+{
+"159
+[; ;ChessTimer.c: 159:             if(datual<7)
+[e $ ! < _datual -> 7 `i 308  ]
+"160
+[; ;ChessTimer.c: 160:               datual+=1;
+[e =+ _datual -> 1 `i ]
+[e :U 308 ]
+"161
+[; ;ChessTimer.c: 161:             while(PORTAbits.RA5==0)
+[e $U 309  ]
+[e :U 310 ]
+"162
+[; ;ChessTimer.c: 162:               display_data(tempo);
+[e ( _display_data (1 _tempo ]
+[e :U 309 ]
+"161
+[; ;ChessTimer.c: 161:             while(PORTAbits.RA5==0)
+[e $ == -> . . _PORTAbits 0 5 `i -> 0 `i 310  ]
+[e :U 311 ]
+"163
+[; ;ChessTimer.c: 163:         }
+}
+[e :U 307 ]
+"164
+[; ;ChessTimer.c: 164:          if(PORTAbits.RA4==0){
+[e $ ! == -> . . _PORTAbits 0 4 `i -> 0 `i 312  ]
+{
+"165
+[; ;ChessTimer.c: 165:             if(datual>0)
+[e $ ! > _datual -> 0 `i 313  ]
+"166
+[; ;ChessTimer.c: 166:               datual-=1;
+[e =- _datual -> 1 `i ]
+[e :U 313 ]
+"167
+[; ;ChessTimer.c: 167:             while(PORTAbits.RA4==0)
+[e $U 314  ]
+[e :U 315 ]
+"168
+[; ;ChessTimer.c: 168:               display_data(tempo);
+[e ( _display_data (1 _tempo ]
+[e :U 314 ]
+"167
+[; ;ChessTimer.c: 167:             while(PORTAbits.RA4==0)
+[e $ == -> . . _PORTAbits 0 4 `i -> 0 `i 315  ]
+[e :U 316 ]
+"169
+[; ;ChessTimer.c: 169:         }
+}
+[e :U 312 ]
+"172
+[; ;ChessTimer.c: 172:         for(int i=0; i<=75; i++){
+{
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+[e $ <= _i -> 75 `i 317  ]
+[e $U 318  ]
+[e :U 317 ]
+{
+"173
+[; ;ChessTimer.c: 173:           if(PORTAbits.RA2==0 || PORTAbits.RA3==0 || PORTAbits.RA5==0 || PORTAbits.RA4==0 || PORTAbits.RA6 ==0)
+[e $ ! || || || || == -> . . _PORTAbits 0 2 `i -> 0 `i == -> . . _PORTAbits 0 3 `i -> 0 `i == -> . . _PORTAbits 0 5 `i -> 0 `i == -> . . _PORTAbits 0 4 `i -> 0 `i == -> . . _PORTAbits 0 6 `i -> 0 `i 320  ]
+"174
+[; ;ChessTimer.c: 174:               break;
+[e $U 318  ]
+[e :U 320 ]
+"175
+[; ;ChessTimer.c: 175:           if(i<=40)
+[e $ ! <= _i -> 40 `i 321  ]
+"176
+[; ;ChessTimer.c: 176:             display_data(tempo);
+[e ( _display_data (1 _tempo ]
+[e $U 322  ]
+"177
+[; ;ChessTimer.c: 177:           else
+[e :U 321 ]
+"178
+[; ;ChessTimer.c: 178:             display_data_refresh(tempo,datual);
+[e ( _display_data_refresh (2 , _tempo _datual ]
+[e :U 322 ]
+"179
+[; ;ChessTimer.c: 179:         }
+}
+[e ++ _i -> 1 `i ]
+[e $ <= _i -> 75 `i 317  ]
+[e :U 318 ]
+}
+"180
+[; ;ChessTimer.c: 180:     }
+}
+[e :U 293 ]
+"143
+[; ;ChessTimer.c: 143:     while(PORTAbits.RA6==1 && PORTAbits.RA7==1){
+[e $ && == -> . . _PORTAbits 0 6 `i -> 1 `i == -> . . _PORTAbits 0 7 `i -> 1 `i 294  ]
+[e :U 295 ]
+"184
+[; ;ChessTimer.c: 184:     while(PORTAbits.RA6==0){}
+[e $U 323  ]
+[e :U 324 ]
+{
+}
+[e :U 323 ]
+[e $ == -> . . _PORTAbits 0 6 `i -> 0 `i 324  ]
+[e :U 325 ]
+"187
+[; ;ChessTimer.c: 187:     datual=2;
+[e = _datual -> 2 `i ]
+[v F2572 `i ~T0 @X0 -> 8 `i s ]
+[i F2572
+:U ..
+"188
+[; ;ChessTimer.c: 188:     int tempoaux[]={10,10,0,0,10,10,10,10};
+-> 10 `i
+-> 10 `i
+-> 0 `i
+-> 0 `i
+-> 10 `i
+-> 10 `i
+-> 10 `i
+-> 10 `i
+..
+]
+[v _tempoaux `i ~T0 @X0 -> 8 `i a ]
+[e = _tempoaux F2572 ]
+"190
+[; ;ChessTimer.c: 190:     while(PORTAbits.RA6==1 && PORTAbits.RA7==1){
+[e $U 326  ]
+[e :U 327 ]
+{
+"191
+[; ;ChessTimer.c: 191:         if(PORTAbits.RA2==0){
+[e $ ! == -> . . _PORTAbits 0 2 `i -> 0 `i 329  ]
+{
+"192
+[; ;ChessTimer.c: 192:             if(tempoinc[datual-2]<9)
+[e $ ! < *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x -> 9 `i 330  ]
+"193
+[; ;ChessTimer.c: 193:               tempoinc[datual-2]+=1;
+[e =+ *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x -> 1 `i ]
+[e :U 330 ]
+"195
+[; ;ChessTimer.c: 195:             tempoaux[datual]=tempoinc[datual-2];
+[e = *U + &U _tempoaux * -> -> _datual `ui `ux -> -> # *U &U _tempoaux `ui `ux *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x ]
+"196
+[; ;ChessTimer.c: 196:             while(PORTAbits.RA2==0)
+[e $U 331  ]
+[e :U 332 ]
+"197
+[; ;ChessTimer.c: 197:               display_data(tempoaux);
+[e ( _display_data (1 &U _tempoaux ]
+[e :U 331 ]
+"196
+[; ;ChessTimer.c: 196:             while(PORTAbits.RA2==0)
+[e $ == -> . . _PORTAbits 0 2 `i -> 0 `i 332  ]
+[e :U 333 ]
+"198
+[; ;ChessTimer.c: 198:         }
+}
+[e :U 329 ]
+"199
+[; ;ChessTimer.c: 199:         if(PORTAbits.RA3==0){
+[e $ ! == -> . . _PORTAbits 0 3 `i -> 0 `i 334  ]
+{
+"200
+[; ;ChessTimer.c: 200:             if(tempoinc[datual-2]>0)
+[e $ ! > *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x -> 0 `i 335  ]
+"201
+[; ;ChessTimer.c: 201:               tempoinc[datual-2]-=1;
+[e =- *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x -> 1 `i ]
+[e :U 335 ]
+"203
+[; ;ChessTimer.c: 203:             tempoaux[datual]=tempoinc[datual-2];
+[e = *U + &U _tempoaux * -> -> _datual `ui `ux -> -> # *U &U _tempoaux `ui `ux *U + _tempoinc * -> - _datual -> 2 `i `x -> -> # *U _tempoinc `i `x ]
+"204
+[; ;ChessTimer.c: 204:             while(PORTAbits.RA3==0)
+[e $U 336  ]
+[e :U 337 ]
+"205
+[; ;ChessTimer.c: 205:               display_data(tempoaux);
+[e ( _display_data (1 &U _tempoaux ]
+[e :U 336 ]
+"204
+[; ;ChessTimer.c: 204:             while(PORTAbits.RA3==0)
+[e $ == -> . . _PORTAbits 0 3 `i -> 0 `i 337  ]
+[e :U 338 ]
+"206
+[; ;ChessTimer.c: 206:         }
+}
+[e :U 334 ]
+"207
+[; ;ChessTimer.c: 207:          if(PORTAbits.RA5==0){
+[e $ ! == -> . . _PORTAbits 0 5 `i -> 0 `i 339  ]
+{
+"208
+[; ;ChessTimer.c: 208:             if(datual==2)
+[e $ ! == _datual -> 2 `i 340  ]
+"209
+[; ;ChessTimer.c: 209:               datual=3;
+[e = _datual -> 3 `i ]
+[e :U 340 ]
+"210
+[; ;ChessTimer.c: 210:             while(PORTAbits.RA5==0)
+[e $U 341  ]
+[e :U 342 ]
+"211
+[; ;ChessTimer.c: 211:               display_data(tempoaux);
+[e ( _display_data (1 &U _tempoaux ]
+[e :U 341 ]
+"210
+[; ;ChessTimer.c: 210:             while(PORTAbits.RA5==0)
+[e $ == -> . . _PORTAbits 0 5 `i -> 0 `i 342  ]
+[e :U 343 ]
+"212
+[; ;ChessTimer.c: 212:         }
+}
+[e :U 339 ]
+"213
+[; ;ChessTimer.c: 213:          if(PORTAbits.RA4==0 ){
+[e $ ! == -> . . _PORTAbits 0 4 `i -> 0 `i 344  ]
+{
+"214
+[; ;ChessTimer.c: 214:             if(datual==3)
+[e $ ! == _datual -> 3 `i 345  ]
+"215
+[; ;ChessTimer.c: 215:               datual=2;
+[e = _datual -> 2 `i ]
+[e :U 345 ]
+"216
+[; ;ChessTimer.c: 216:             while(PORTAbits.RA4==0)
+[e $U 346  ]
+[e :U 347 ]
+"217
+[; ;ChessTimer.c: 217:               display_data(tempoaux);
+[e ( _display_data (1 &U _tempoaux ]
+[e :U 346 ]
+"216
+[; ;ChessTimer.c: 216:             while(PORTAbits.RA4==0)
+[e $ == -> . . _PORTAbits 0 4 `i -> 0 `i 347  ]
+[e :U 348 ]
+"218
+[; ;ChessTimer.c: 218:         }
+}
+[e :U 344 ]
+"220
+[; ;ChessTimer.c: 220:         for(int i=0; i<=75; i++){
+{
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+[e $ <= _i -> 75 `i 349  ]
+[e $U 350  ]
+[e :U 349 ]
+{
+"221
+[; ;ChessTimer.c: 221:           if(PORTAbits.RA2==0 || PORTAbits.RA3==0 || PORTAbits.RA5==0 || PORTAbits.RA4==0 || PORTAbits.RA6 ==0 || PORTAbits.RA7 == 0)
+[e $ ! || || || || || == -> . . _PORTAbits 0 2 `i -> 0 `i == -> . . _PORTAbits 0 3 `i -> 0 `i == -> . . _PORTAbits 0 5 `i -> 0 `i == -> . . _PORTAbits 0 4 `i -> 0 `i == -> . . _PORTAbits 0 6 `i -> 0 `i == -> . . _PORTAbits 0 7 `i -> 0 `i 352  ]
+"222
+[; ;ChessTimer.c: 222:             break;
+[e $U 350  ]
+[e :U 352 ]
+"223
+[; ;ChessTimer.c: 223:           if(i<=40)
+[e $ ! <= _i -> 40 `i 353  ]
+"224
+[; ;ChessTimer.c: 224:             display_data(tempoaux);
+[e ( _display_data (1 &U _tempoaux ]
+[e $U 354  ]
+"225
+[; ;ChessTimer.c: 225:           else
+[e :U 353 ]
+"226
+[; ;ChessTimer.c: 226:             display_data_refresh(tempoaux,datual);
+[e ( _display_data_refresh (2 , &U _tempoaux _datual ]
+[e :U 354 ]
+"227
+[; ;ChessTimer.c: 227:         }
+}
+[e ++ _i -> 1 `i ]
+[e $ <= _i -> 75 `i 349  ]
+[e :U 350 ]
+}
+"228
+[; ;ChessTimer.c: 228:     }
+}
+[e :U 326 ]
+"190
+[; ;ChessTimer.c: 190:     while(PORTAbits.RA6==1 && PORTAbits.RA7==1){
+[e $ && == -> . . _PORTAbits 0 6 `i -> 1 `i == -> . . _PORTAbits 0 7 `i -> 1 `i 327  ]
+[e :U 328 ]
+"229
+[; ;ChessTimer.c: 229: }
+[e :UE 292 ]
+}
+"231
+[; ;ChessTimer.c: 231: void incremento (int tempo[], int player, int tempo_inc[]){
+[v _incremento `(v ~T0 @X0 1 ef3`*i`i`*i ]
+{
+[e :U _incremento ]
+[v _tempo `*i ~T0 @X0 1 r1 ]
+[v _player `i ~T0 @X0 1 r2 ]
+[v _tempo_inc `*i ~T0 @X0 1 r3 ]
+[f ]
+"232
+[; ;ChessTimer.c: 232:   if(player==2){
+[e $ ! == _player -> 2 `i 356  ]
+{
+"233
+[; ;ChessTimer.c: 233:     tempo[3]+=tempo_inc[1];
+[e =+ *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x *U + _tempo_inc * -> -> 1 `i `x -> -> # *U _tempo_inc `i `x ]
+"234
+[; ;ChessTimer.c: 234:     if(tempo[3]>=10){
+[e $ ! >= *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x -> 10 `i 357  ]
+{
+"235
+[; ;ChessTimer.c: 235:       tempo[3]-=10;
+[e =- *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x -> 10 `i ]
+"236
+[; ;ChessTimer.c: 236:       tempo[2]+=1;
+[e =+ *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"237
+[; ;ChessTimer.c: 237:     }
+}
+[e :U 357 ]
+"238
+[; ;ChessTimer.c: 238:     tempo[2]+=tempo_inc[0];
+[e =+ *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x *U + _tempo_inc * -> -> 0 `i `x -> -> # *U _tempo_inc `i `x ]
+"239
+[; ;ChessTimer.c: 239:     if(tempo[2]>=6){
+[e $ ! >= *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -> 6 `i 358  ]
+{
+"240
+[; ;ChessTimer.c: 240:       tempo[2]-=6;
+[e =- *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -> 6 `i ]
+"241
+[; ;ChessTimer.c: 241:       tempo[1] += 1;
+[e =+ *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"242
+[; ;ChessTimer.c: 242:       if(tempo[1]>=10){
+[e $ ! >= *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -> 10 `i 359  ]
+{
+"243
+[; ;ChessTimer.c: 243:         tempo[1]-=10;
+[e =- *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -> 10 `i ]
+"244
+[; ;ChessTimer.c: 244:         tempo[0]+=1;
+[e =+ *U + _tempo * -> -> 0 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"245
+[; ;ChessTimer.c: 245:       }
+}
+[e :U 359 ]
+"246
+[; ;ChessTimer.c: 246:     }
+}
+[e :U 358 ]
+"247
+[; ;ChessTimer.c: 247:   }
+}
+[e :U 356 ]
+"248
+[; ;ChessTimer.c: 248:   if(player==1){
+[e $ ! == _player -> 1 `i 360  ]
+{
+"249
+[; ;ChessTimer.c: 249:     tempo[7]+=tempo_inc[1];
+[e =+ *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x *U + _tempo_inc * -> -> 1 `i `x -> -> # *U _tempo_inc `i `x ]
+"250
+[; ;ChessTimer.c: 250:     if(tempo[7]>=10){
+[e $ ! >= *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x -> 10 `i 361  ]
+{
+"251
+[; ;ChessTimer.c: 251:       tempo[7]-=10;
+[e =- *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x -> 10 `i ]
+"252
+[; ;ChessTimer.c: 252:       tempo[6]+=1;
+[e =+ *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"253
+[; ;ChessTimer.c: 253:     }
+}
+[e :U 361 ]
+"254
+[; ;ChessTimer.c: 254:     tempo[6]+=tempo_inc[0];
+[e =+ *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x *U + _tempo_inc * -> -> 0 `i `x -> -> # *U _tempo_inc `i `x ]
+"255
+[; ;ChessTimer.c: 255:     if(tempo[6]>=6){
+[e $ ! >= *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -> 6 `i 362  ]
+{
+"256
+[; ;ChessTimer.c: 256:       tempo[6]-=6;
+[e =- *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -> 6 `i ]
+"257
+[; ;ChessTimer.c: 257:       tempo[5]+=1;
+[e =+ *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"258
+[; ;ChessTimer.c: 258:       if(tempo[5]>=10){
+[e $ ! >= *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -> 10 `i 363  ]
+{
+"259
+[; ;ChessTimer.c: 259:         tempo[5]-=10;
+[e =- *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -> 10 `i ]
+"260
+[; ;ChessTimer.c: 260:         tempo[4]+=1;
+[e =+ *U + _tempo * -> -> 4 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"261
+[; ;ChessTimer.c: 261:       }
+}
+[e :U 363 ]
+"262
+[; ;ChessTimer.c: 262:     }
+}
+[e :U 362 ]
+"263
+[; ;ChessTimer.c: 263:   }
+}
+[e :U 360 ]
+"264
+[; ;ChessTimer.c: 264: }
+[e :UE 355 ]
+}
+"266
+[; ;ChessTimer.c: 266: void decremento(int *lastseg, int hour[], int tempo[], int player){
+[v _decremento `(v ~T0 @X0 1 ef4`*i`*i`*i`i ]
+{
+[e :U _decremento ]
+[v _lastseg `*i ~T0 @X0 1 r1 ]
+[v _hour `*i ~T0 @X0 1 r2 ]
+[v _tempo `*i ~T0 @X0 1 r3 ]
+[v _player `i ~T0 @X0 1 r4 ]
+[f ]
+"267
+[; ;ChessTimer.c: 267:   if (*lastseg!=hour[3]){
+[e $ ! != *U _lastseg *U + _hour * -> -> 3 `i `x -> -> # *U _hour `i `x 365  ]
+{
+"268
+[; ;ChessTimer.c: 268:     if(player==2){
+[e $ ! == _player -> 2 `i 366  ]
+{
+"269
+[; ;ChessTimer.c: 269:       tempo[3]-=1;
+[e =- *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"270
+[; ;ChessTimer.c: 270:       if(tempo[3]==-1){
+[e $ ! == *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 367  ]
+{
+"271
+[; ;ChessTimer.c: 271:         tempo[3]=9;
+[e = *U + _tempo * -> -> 3 `i `x -> -> # *U _tempo `i `x -> 9 `i ]
+"272
+[; ;ChessTimer.c: 272:         tempo[2]-=1;
+[e =- *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"273
+[; ;ChessTimer.c: 273:         if(tempo[2]==-1){
+[e $ ! == *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 368  ]
+{
+"274
+[; ;ChessTimer.c: 274:           tempo[2]=5;
+[e = *U + _tempo * -> -> 2 `i `x -> -> # *U _tempo `i `x -> 5 `i ]
+"275
+[; ;ChessTimer.c: 275:           tempo[1]-=1;
+[e =- *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"276
+[; ;ChessTimer.c: 276:           if(tempo[1]==-1){
+[e $ ! == *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 369  ]
+{
+"277
+[; ;ChessTimer.c: 277:             tempo[1]=9;
+[e = *U + _tempo * -> -> 1 `i `x -> -> # *U _tempo `i `x -> 9 `i ]
+"278
+[; ;ChessTimer.c: 278:             tempo[0]-=1;
+[e =- *U + _tempo * -> -> 0 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"279
+[; ;ChessTimer.c: 279:           }
+}
+[e :U 369 ]
+"280
+[; ;ChessTimer.c: 280:         }
+}
+[e :U 368 ]
+"281
+[; ;ChessTimer.c: 281:       }
+}
+[e :U 367 ]
+"282
+[; ;ChessTimer.c: 282:     }
+}
+[e :U 366 ]
+"283
+[; ;ChessTimer.c: 283:     if(player==1){
+[e $ ! == _player -> 1 `i 370  ]
+{
+"284
+[; ;ChessTimer.c: 284:       tempo[7]-=1;
+[e =- *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"285
+[; ;ChessTimer.c: 285:       if(tempo[7]==-1){
+[e $ ! == *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 371  ]
+{
+"286
+[; ;ChessTimer.c: 286:         tempo[7]=9;
+[e = *U + _tempo * -> -> 7 `i `x -> -> # *U _tempo `i `x -> 9 `i ]
+"287
+[; ;ChessTimer.c: 287:         tempo[6]-=1;
+[e =- *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"288
+[; ;ChessTimer.c: 288:         if(tempo[6]==-1){
+[e $ ! == *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 372  ]
+{
+"289
+[; ;ChessTimer.c: 289:           tempo[6]=5;
+[e = *U + _tempo * -> -> 6 `i `x -> -> # *U _tempo `i `x -> 5 `i ]
+"290
+[; ;ChessTimer.c: 290:           tempo[5]-=1;
+[e =- *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"291
+[; ;ChessTimer.c: 291:           if(tempo[5]==-1){
+[e $ ! == *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -U -> 1 `i 373  ]
+{
+"292
+[; ;ChessTimer.c: 292:             tempo[5]=9;
+[e = *U + _tempo * -> -> 5 `i `x -> -> # *U _tempo `i `x -> 9 `i ]
+"293
+[; ;ChessTimer.c: 293:             tempo[4]-=1;
+[e =- *U + _tempo * -> -> 4 `i `x -> -> # *U _tempo `i `x -> 1 `i ]
+"294
+[; ;ChessTimer.c: 294:           }
+}
+[e :U 373 ]
+"295
+[; ;ChessTimer.c: 295:         }
+}
+[e :U 372 ]
+"296
+[; ;ChessTimer.c: 296:       }
+}
+[e :U 371 ]
+"297
+[; ;ChessTimer.c: 297:     }
+}
+[e :U 370 ]
+"298
+[; ;ChessTimer.c: 298:    *lastseg=hour[3];
+[e = *U _lastseg *U + _hour * -> -> 3 `i `x -> -> # *U _hour `i `x ]
+"299
+[; ;ChessTimer.c: 299:   }
+}
+[e :U 365 ]
+"300
+[; ;ChessTimer.c: 300: }
+[e :UE 364 ]
+}
+"302
+[; ;ChessTimer.c: 302: int win(int tempo[]){
+[v _win `(i ~T0 @X0 1 ef1`*i ]
+{
+[e :U _win ]
+[v _tempo `*i ~T0 @X0 1 r1 ]
+[f ]
+"303
+[; ;ChessTimer.c: 303:   int aux=0, i=0;
+[v _aux `i ~T0 @X0 1 a ]
+[e = _aux -> 0 `i ]
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+"304
+[; ;ChessTimer.c: 304:   while(i<=3){
+[e $U 375  ]
+[e :U 376 ]
+{
+"305
+[; ;ChessTimer.c: 305:     if(tempo[i]!=0){
+[e $ ! != *U + _tempo * -> _i `x -> -> # *U _tempo `i `x -> 0 `i 378  ]
+{
+"306
+[; ;ChessTimer.c: 306:         aux=1;
+[e = _aux -> 1 `i ]
+"307
+[; ;ChessTimer.c: 307:     }
+}
+[e :U 378 ]
+"308
+[; ;ChessTimer.c: 308:     i++;
+[e ++ _i -> 1 `i ]
+"309
+[; ;ChessTimer.c: 309:   }
+}
+[e :U 375 ]
+"304
+[; ;ChessTimer.c: 304:   while(i<=3){
+[e $ <= _i -> 3 `i 376  ]
+[e :U 377 ]
+"311
+[; ;ChessTimer.c: 311:   if(aux==0){
+[e $ ! == _aux -> 0 `i 379  ]
+{
+"312
+[; ;ChessTimer.c: 312:     return 1;
+[e ) -> 1 `i ]
+[e $UE 374  ]
+"313
+[; ;ChessTimer.c: 313:   }
+}
+[e $U 380  ]
+"315
+[; ;ChessTimer.c: 315:   else if (aux==1){
+[e :U 379 ]
+[e $ ! == _aux -> 1 `i 381  ]
+{
+"316
+[; ;ChessTimer.c: 316:     aux=0;
+[e = _aux -> 0 `i ]
+"317
+[; ;ChessTimer.c: 317:     while(i<=7){
+[e $U 382  ]
+[e :U 383 ]
+{
+"318
+[; ;ChessTimer.c: 318:       if(tempo[i]!=0){
+[e $ ! != *U + _tempo * -> _i `x -> -> # *U _tempo `i `x -> 0 `i 385  ]
+{
+"319
+[; ;ChessTimer.c: 319:           aux=1;
+[e = _aux -> 1 `i ]
+"320
+[; ;ChessTimer.c: 320:       }
+}
+[e :U 385 ]
+"321
+[; ;ChessTimer.c: 321:       i++;
+[e ++ _i -> 1 `i ]
+"322
+[; ;ChessTimer.c: 322:     }
+}
+[e :U 382 ]
+"317
+[; ;ChessTimer.c: 317:     while(i<=7){
+[e $ <= _i -> 7 `i 383  ]
+[e :U 384 ]
+"324
+[; ;ChessTimer.c: 324:     if(aux==0){
+[e $ ! == _aux -> 0 `i 386  ]
+{
+"325
+[; ;ChessTimer.c: 325:         return 1;
+[e ) -> 1 `i ]
+[e $UE 374  ]
+"326
+[; ;ChessTimer.c: 326:     }
+}
+[e :U 386 ]
+"327
+[; ;ChessTimer.c: 327:   }
+}
+[e :U 381 ]
+[e :U 380 ]
+"329
+[; ;ChessTimer.c: 329:   return 0;
+[e ) -> 0 `i ]
+[e $UE 374  ]
+"330
+[; ;ChessTimer.c: 330: }
+[e :UE 374 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"332
+[; ;ChessTimer.c: 332: void main(void) {
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"334
+[; ;ChessTimer.c: 334:   config();
+[e ( _config ..  ]
+"335
+[; ;ChessTimer.c: 335:   init_DS(0x68);
+[e ( _init_DS (1 -> -> 104 `i `uc ]
+"337
+[; ;ChessTimer.c: 337:   while(1){
+[e :U 389 ]
+{
+[v F2589 `i ~T0 @X0 -> 8 `i s ]
+[i F2589
+:U ..
+"339
+[; ;ChessTimer.c: 339:     int tempo[]={0,0,0,0,0,0,0,0};
+-> 0 `i
+-> 0 `i
+-> 0 `i
+-> 0 `i
+-> 0 `i
+-> 0 `i
+-> 0 `i
+-> 0 `i
+..
+]
+[v _tempo `i ~T0 @X0 -> 8 `i a ]
+[e = _tempo F2589 ]
+"340
+[; ;ChessTimer.c: 340:     int hour[6];
+[v _hour `i ~T0 @X0 -> 6 `i a ]
+"341
+[; ;ChessTimer.c: 341:     int player=0;
+[v _player `i ~T0 @X0 1 a ]
+[e = _player -> 0 `i ]
+[v F2593 `i ~T0 @X0 -> 2 `i s ]
+[i F2593
+:U ..
+"342
+[; ;ChessTimer.c: 342:     int tempoinc[]={0,0};
+-> 0 `i
+-> 0 `i
+..
+]
+[v _tempoinc `i ~T0 @X0 -> 2 `i a ]
+[e = _tempoinc F2593 ]
+"343
+[; ;ChessTimer.c: 343:     write_Hour(0,0,0);
+[e ( _write_Hour (3 , , -> -> 0 `i `uc -> -> 0 `i `uc -> -> 0 `i `uc ]
+"344
+[; ;ChessTimer.c: 344:     read_Hour(hour);
+[e ( _read_Hour (1 &U _hour ]
+"345
+[; ;ChessTimer.c: 345:     int lastseg= hour[3];
+[v _lastseg `i ~T0 @X0 1 a ]
+[e = _lastseg *U + &U _hour * -> -> -> 3 `i `ui `ux -> -> # *U &U _hour `ui `ux ]
+"346
+[; ;ChessTimer.c: 346:     PORTB=0xff;
+[e = _PORTB -> -> 255 `i `uc ]
+"348
+[; ;ChessTimer.c: 348:     menu(tempo,tempoinc);
+[e ( _menu (2 , &U _tempo &U _tempoinc ]
+"350
+[; ;ChessTimer.c: 350:     while(!win(tempo) && PORTAbits.RA7==1)
+[e $U 391  ]
+[e :U 392 ]
+"351
+[; ;ChessTimer.c: 351:     {
+{
+"352
+[; ;ChessTimer.c: 352:         read_Hour(hour);
+[e ( _read_Hour (1 &U _hour ]
+"354
+[; ;ChessTimer.c: 354:         if(PORTAbits.RA0==0 && player!=2){
+[e $ ! && == -> . . _PORTAbits 0 0 `i -> 0 `i != _player -> 2 `i 394  ]
+{
+"355
+[; ;ChessTimer.c: 355:             incremento(tempo, player, tempoinc);
+[e ( _incremento (3 , , &U _tempo _player &U _tempoinc ]
+"356
+[; ;ChessTimer.c: 356:             player=2;
+[e = _player -> 2 `i ]
+"357
+[; ;ChessTimer.c: 357:             while(PORTAbits.RA0==0){
+[e $U 395  ]
+[e :U 396 ]
+{
+"358
+[; ;ChessTimer.c: 358:                 display_data(tempo);
+[e ( _display_data (1 &U _tempo ]
+"359
+[; ;ChessTimer.c: 359:             }
+}
+[e :U 395 ]
+"357
+[; ;ChessTimer.c: 357:             while(PORTAbits.RA0==0){
+[e $ == -> . . _PORTAbits 0 0 `i -> 0 `i 396  ]
+[e :U 397 ]
+"360
+[; ;ChessTimer.c: 360:         }
+}
+[e :U 394 ]
+"361
+[; ;ChessTimer.c: 361:         if(PORTAbits.RA1==0 && player!=1){
+[e $ ! && == -> . . _PORTAbits 0 1 `i -> 0 `i != _player -> 1 `i 398  ]
+{
+"362
+[; ;ChessTimer.c: 362:             incremento(tempo, player, tempoinc);
+[e ( _incremento (3 , , &U _tempo _player &U _tempoinc ]
+"363
+[; ;ChessTimer.c: 363:             player=1;
+[e = _player -> 1 `i ]
+"364
+[; ;ChessTimer.c: 364:             while(PORTAbits.RA1==0){
+[e $U 399  ]
+[e :U 400 ]
+{
+"365
+[; ;ChessTimer.c: 365:                 display_data(tempo);
+[e ( _display_data (1 &U _tempo ]
+"366
+[; ;ChessTimer.c: 366:             }
+}
+[e :U 399 ]
+"364
+[; ;ChessTimer.c: 364:             while(PORTAbits.RA1==0){
+[e $ == -> . . _PORTAbits 0 1 `i -> 0 `i 400  ]
+[e :U 401 ]
+"367
+[; ;ChessTimer.c: 367:         }
+}
+[e :U 398 ]
+"369
+[; ;ChessTimer.c: 369:         decremento(&lastseg, hour, tempo, player);
+[e ( _decremento (4 , , , &U _lastseg &U _hour &U _tempo _player ]
+"370
+[; ;ChessTimer.c: 370:         display_data(tempo);
+[e ( _display_data (1 &U _tempo ]
+"372
+[; ;ChessTimer.c: 372:     }
+}
+[e :U 391 ]
+"350
+[; ;ChessTimer.c: 350:     while(!win(tempo) && PORTAbits.RA7==1)
+[e $ && ! != ( _win (1 &U _tempo -> 0 `i == -> . . _PORTAbits 0 7 `i -> 1 `i 392  ]
+[e :U 393 ]
+"373
+[; ;ChessTimer.c: 373:     if(PORTAbits.RA7==1){
+[e $ ! == -> . . _PORTAbits 0 7 `i -> 1 `i 402  ]
+{
+"374
+[; ;ChessTimer.c: 374:       for(int i=0; i<=10; i++){
+{
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+[e $ <= _i -> 10 `i 403  ]
+[e $U 404  ]
+[e :U 403 ]
+{
+"375
+[; ;ChessTimer.c: 375:         PORTEbits.RE0=1;
+[e = . . _PORTEbits 0 0 -> -> 1 `i `uc ]
+"376
+[; ;ChessTimer.c: 376:         display_data(tempo);
+[e ( _display_data (1 &U _tempo ]
+"377
+[; ;ChessTimer.c: 377:         _delay((unsigned long)((50)*(1600000/4000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 1600000 `l `d .4000.0 `ul ]
+"378
+[; ;ChessTimer.c: 378:       }
+}
+[e ++ _i -> 1 `i ]
+[e $ <= _i -> 10 `i 403  ]
+[e :U 404 ]
+}
+"380
+[; ;ChessTimer.c: 380:       PORTEbits.RE0=0;
+[e = . . _PORTEbits 0 0 -> -> 0 `i `uc ]
+"381
+[; ;ChessTimer.c: 381:     }
+}
+[e :U 402 ]
+"383
+[; ;ChessTimer.c: 383:     while(PORTAbits.RA7==1){
+[e $U 406  ]
+[e :U 407 ]
+{
+"384
+[; ;ChessTimer.c: 384:       display_data(tempo);
+[e ( _display_data (1 &U _tempo ]
+"385
+[; ;ChessTimer.c: 385:     }
+}
+[e :U 406 ]
+"383
+[; ;ChessTimer.c: 383:     while(PORTAbits.RA7==1){
+[e $ == -> . . _PORTAbits 0 7 `i -> 1 `i 407  ]
+[e :U 408 ]
+"387
+[; ;ChessTimer.c: 387:     while(PORTAbits.RA7==0){}
+[e $U 409  ]
+[e :U 410 ]
+{
+}
+[e :U 409 ]
+[e $ == -> . . _PORTAbits 0 7 `i -> 0 `i 410  ]
+[e :U 411 ]
+"389
+[; ;ChessTimer.c: 389:   }
+}
+[e :U 388 ]
+[e $U 389  ]
+[e :U 390 ]
+"390
+[; ;ChessTimer.c: 390:   return;
+[e $UE 387  ]
+"391
+[; ;ChessTimer.c: 391: }
+[e :UE 387 ]
+}
